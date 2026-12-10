@@ -1,4 +1,7 @@
 .venv
 runs/segment/output/*
+stereo/dataset/*
+stereo/results/*
+results/*
 tes
 .idea
